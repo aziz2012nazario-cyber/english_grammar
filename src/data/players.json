@@ -2184,7 +2184,7 @@
     "id": "P_0003",
     "name": "Beckenbauer",
     "image": "/players/beckenbauer.png",
-    "rating": 96,
+    "rating": 99,
     "rarity": "Icon",
     "position": "CB",
     "alt_positions": [
@@ -2248,7 +2248,7 @@
       "average_rating": 0
     },
     "market": {
-      "price": 50000000,
+      "price": 200000000,
       "price_change": 0,
       "trend": "stable",
       "supply": 5,
@@ -2345,7 +2345,7 @@
     "id": "P_0005",
     "name": "Zidane",
     "image": "/players/zidane.png",
-    "rating": 97,
+    "rating": 99,
     "rarity": "Icon",
     "position": "CAM",
     "alt_positions": [
@@ -2408,7 +2408,7 @@
       "average_rating": 0
     },
     "market": {
-      "price": 50000000,
+      "price": 200000000,
       "price_change": 0,
       "trend": "stable",
       "supply": 3,
@@ -2510,7 +2510,7 @@
     "id": "P_0009",
     "name": "Ramos",
     "image": "/players/ramos.png",
-    "rating": 98,
+    "rating": 99,
     "rarity": "Special Event",
     "position": "CB",
     "alt_positions": [
@@ -2573,7 +2573,7 @@
       "average_rating": 0
     },
     "market": {
-      "price": 150000000,
+      "price": 200000000,
       "price_change": 0,
       "trend": "stable",
       "supply": 5,
@@ -3157,7 +3157,7 @@
     "id": "P_0025",
     "name": "Lamine Yamal",
     "image": "/players/lamine_yamal.png",
-    "rating": 99,
+    "rating": 97,
     "rarity": "Special Event",
     "position": "RW",
     "alt_positions": [
@@ -3221,7 +3221,7 @@
       "average_rating": 0
     },
     "market": {
-      "price": 200000000,
+      "price": 50000000,
       "price_change": 0,
       "trend": "stable",
       "supply": 5,
@@ -3238,7 +3238,7 @@
     "id": "P_0026",
     "name": "Raphinha",
     "image": "/players/raphina.png",
-    "rating": 99,
+    "rating": 97,
     "rarity": "Special Event",
     "position": "LW",
     "alt_positions": [
@@ -3303,7 +3303,7 @@
       "average_rating": 0
     },
     "market": {
-      "price": 200000000,
+      "price": 50000000,
       "price_change": 0,
       "trend": "stable",
       "supply": 3,
