@@ -23,6 +23,7 @@ interface AppState {
   removePlayerFromCollection: (ownedId: string) => void;
   assignToSquad: (position: string, ownedId: string | null) => void;
   sellPlayer: (ownedId: string, price: number) => void;
+  sellAllPlayers: () => void;
   resetGame: () => void;
 }
 
@@ -101,6 +102,18 @@ export const useAppStore = create<AppState>()(
       sellPlayer: (ownedId, price) => {
         get().removePlayerFromCollection(ownedId);
         get().addCoins(price);
+      },
+
+      sellAllPlayers: () => {
+        const { collection, addCoins } = get();
+        if (collection.length === 0) return;
+        
+        const totalValue = collection.reduce((sum, p) => sum + (p.market?.price || 0), 0);
+        addCoins(totalValue);
+        set({ 
+          collection: [],
+          squad: { ...initialSquad } // Also clear squad as players are sold
+        });
       },
 
       resetGame: () => set({

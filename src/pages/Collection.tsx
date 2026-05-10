@@ -7,9 +7,17 @@ import { Search } from 'lucide-react';
 import { OwnedPlayer } from '../types';
 
 export const Collection = () => {
-  const { collection } = useAppStore();
+  const { collection, sellAllPlayers } = useAppStore();
   const [search, setSearch] = useState('');
   const [selectedPlayer, setSelectedPlayer] = useState<OwnedPlayer | null>(null);
+  
+  const handleSellAll = () => {
+    if (collection.length === 0) return;
+    const totalValue = collection.reduce((sum, p) => sum + (p.market?.price || 0), 0);
+    if (window.confirm(`Haqiqatan ham barcha o'yinchilaringizni ${totalValue.toLocaleString()} Coins evaziga sotmoqchimisiz? Bu amalni ortga qaytarib bo'lmaydi!`)) {
+      sellAllPlayers();
+    }
+  };
   
   // Filters
   const [positionFilter, setPositionFilter] = useState('All');
@@ -55,7 +63,17 @@ export const Collection = () => {
       className="p-6 max-w-7xl mx-auto"
     >
       <div className="flex flex-col md:flex-row justify-between items-start md:items-center mb-8 gap-4">
-        <h1 className="text-4xl font-bold">My Club <span className="text-gray-400 text-2xl">({collection.length})</span></h1>
+        <div className="flex flex-col gap-2">
+          <h1 className="text-4xl font-bold">My Club <span className="text-gray-400 text-2xl">({collection.length})</span></h1>
+          {collection.length > 0 && (
+            <button 
+              onClick={handleSellAll}
+              className="bg-red-500/20 hover:bg-red-500/30 text-red-400 border border-red-500/50 px-4 py-1 rounded-full text-sm font-bold transition-all w-fit"
+            >
+              Sell All Club
+            </button>
+          )}
+        </div>
         
         <div className="flex flex-wrap gap-4 w-full md:w-auto">
           <div className="relative flex-1 md:w-64">
